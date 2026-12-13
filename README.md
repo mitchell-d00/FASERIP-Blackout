@@ -2,6 +2,8 @@
 
 # FASERIP: Blackout
 
+**[Play in your browser](https://mitchell-d00.github.io/FASERIP-Blackout/)**
+
 A solo superhero adventure that runs in the browser, built on the FASERIP
 tabletop rules by Gurbintroll Games. Roll up a hero, pick two powers, and stop
 whoever has switched off every light in Harbor City.
@@ -9,10 +11,6 @@ whoever has switched off every light in Harbor City.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The game will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 Your progress is saved in the browser, so you can close the page and come back.
 
